@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wake-on-LAN Frontend</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Wake-on-LAN</h1>
+        
+        <div class="form-group">
+            <label for="macAddress">Dirección MAC:</label>
+            <input type="text" id="macAddress" placeholder="Ej: 40:B0:34:1D:E4:A2" value="40:B0:34:1D:E4:A2">
+        </div>
+        
+        <div class="form-group">
+            <label for="ipAddress">Dirección IP:</label>
+            <input type="text" id="ipAddress" placeholder="Ej: 255.255.255.255" value="255.255.255.255">
+        </div>
+        
+        <div class="form-group">
+            <label for="port">Puerto:</label>
+            <input type="text" id="port" placeholder="Ej: 9" value="9">
+        </div>
+        
+        <button id="wakeButton">Enviar señal Wake-on-LAN</button>
+        
+        <div id="statusMessage" class="status"></div>
+        
+        <div class="device-list">
+            <h2>Dispositivos guardados</h2>
+            <div class="device-item">
+                <div class="device-info">
+                    <div class="device-name">Mi PC</div>
+                    <div class="device-mac">40:B0:34:1D:E4:A2</div>
+                </div>
+                <button class="wake-btn" data-mac="40:B0:34:1D:E4:A2">Despertar</button>
+            </div>
+        </div>
+        
+        <div class="info">
+            <h3>Información:</h3>
+            <ul>
+                <li>Wake-on-LAN permite encender dispositivos de forma remota</li>
+                <li>La dirección MAC debe tener el formato correcto (XX:XX:XX:XX:XX:XX)</li>
+                <li>La IP de difusión 255.255.255.255 envía la señal a toda la red</li>
+                <li>El puerto 9 es el estándar para Wake-on-LAN</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
